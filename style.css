@@ -273,3 +273,4 @@ button,a,input{-webkit-tap-highlight-color:transparent;touch-action:manipulation
 }
 @media(hover:none){.envelope:not(.open) .card{translate:0 -28%}.primary:hover,.play:hover{transform:none}}
 
+.floating[hidden]{display:none}
