@@ -1,0 +1,83 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Привет, Балбеска! ✦ Для Влады</title>
+<meta name="theme-color" content="#050505">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="Привет, Балбеска! Для Влады — фотографии, песня и письмо.">
+<link rel="icon" href="assets/star.svg" type="image/svg+xml">
+<link rel="preload" href="assets/4.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/v4.jpg" as="image" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="flash" viewBox="0 0 100 100"><path d="M50 0Q52 48 100 50Q52 52 50 100Q48 52 0 50Q48 48 50 0Z" fill="currentColor"/></symbol>
+<symbol id="mail" viewBox="0 0 24 20"><path d="M2 3h20v14H2zM2 4l10 8L22 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 2L22 12L5 22Z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M5 3H10V21H5ZM14 3H19V21H14Z" fill="currentColor"/></symbol>
+</defs></svg>
+<main>
+<section id="top">
+<div class="portrait"><div class="photo p4"></div></div><div class="waves"></div>
+<header><a href="#top" class="brand"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="4"><ellipse cx="30" cy="30" rx="8" ry="27" transform="rotate(0 30 30)"/><ellipse cx="30" cy="30" rx="8" ry="27" transform="rotate(30 30 30)"/><ellipse cx="30" cy="30" rx="8" ry="27" transform="rotate(60 30 30)"/><ellipse cx="30" cy="30" rx="8" ry="27" transform="rotate(90 30 30)"/><ellipse cx="30" cy="30" rx="8" ry="27" transform="rotate(120 30 30)"/><ellipse cx="30" cy="30" rx="8" ry="27" transform="rotate(150 30 30)"/></svg>для тебя</a>
+<nav><a href="#about">О тебе</a><a href="#song">Музыка</a><a href="#album">Фотоальбом</a></nav>
+<a href="#letter" class="pill"><svg><use href="#mail"/></svg>Письмо</a></header>
+<div class="intro">
+<div class="hand">Привет, <svg viewBox="0 0 118 62"><path d="M4 13Q71 -16 111 56M84 47L112 57L115 30" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+<h1>Балбеска!</h1>
+<p>Просто хочу напомнить, какая ты классная и как мне повезло с&nbsp;тобой дружить.</p>
+<a class="primary" href="#about">За что я тебя ценю <svg><use href="#arr"/></svg></a>
+</div>
+<canvas id="star" width="320" height="320"></canvas>
+<svg class="glints" viewBox="0 0 120 125"><use href="#flash" x="0" y="12" width="95" height="100"/><use href="#flash" x="78" y="0" width="40" height="40"/></svg>
+<a href="#song" class="needle" aria-label="Перейти к песне"><svg viewBox="0 0 120 120"><defs><path id="circle" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs><text fill="white" font-size="12" letter-spacing="2"><textPath href="#circle" textLength="287">ЭТА ПЕСНЯ ПРО ТЕБЯ ✦ СЛУШАЙ ✦ </textPath></text></svg><span class="eq"></span></a>
+<div class="runner"><div class="tape" aria-hidden="true"></div></div>
+</section>
+<section id="about">
+<div class="mesh"></div>
+<div class="title"><h2>За что я тебя <em>ценю</em></h2><div class="switches"><button class="prev round" aria-label="Предыдущий комплимент"><svg><use href="#arr"/></svg></button><button class="next round" aria-label="Следующий комплимент"><svg><use href="#arr"/></svg></button></div></div>
+<div class="panels"></div>
+</section>
+<section id="song">
+<div class="cafe"><div class="photo p7"></div></div>
+<div class="waves"></div>
+<div class="music">
+<div class="tag"><span class="eq"></span> В наушниках лучше</div>
+<h2>Эта песня<br>ассоциируется<br><em>с тобой</em></h2>
+<div class="player">
+<button class="play" aria-label="Включить песню"><svg><use href="#play"/></svg></button>
+<div class="track"><strong>type 0, Onda andar — park music</strong>
+<div class="seek"><div class="bars"></div><input type="range" min="0" max="1000" value="0" aria-label="Позиция в песне"></div>
+<div class="times"><span id="elapsed">0:00</span><span id="duration"></span></div></div>
+</div>
+<div class="note">нажми, чтобы послушать ♫</div>
+<audio preload="none" src="assets/track.mp3"></audio>
+</div>
+<div class="record" aria-hidden="true"><div class="disc"><div class="label"><span class="photo p9"></span></div></div></div>
+</section>
+<section id="album" aria-label="Фотоальбом">
+<div class="movie"></div><div class="shadows"></div>
+<div class="cinemaTop"><div class="tag"><i></i>В главной роли — Влада</div><span class="timecode"></span></div>
+<div class="scene">
+<h2></h2><div class="subtitle"></div>
+<div class="controls"><button aria-label="Предыдущая фотография" class="prev round"><svg><use href="#arr"/></svg></button><button aria-label="Пауза" class="slidePlay round"></button><button aria-label="Следующая фотография" class="next round"><svg><use href="#arr"/></svg></button>
+<span class="count"></span><div class="progress"><div></div></div></div>
+<button class="allphotos"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="7" height="7"/><rect x="12" y="1" width="7" height="7"/><rect x="1" y="12" width="7" height="7"/><rect x="12" y="12" width="7" height="7"/></svg>Все 10 фото</button></div>
+<div class="film"></div>
+</section>
+<section id="letter">
+<div class="mesh"></div><div class="waves"></div>
+<div class="ending"><div class="tiny">последнее, но важное</div>
+<h2>Тебе <br> <em>письмо</em></h2>
+<button class="primary read">Открыть письмо <svg><use href="#mail"/></svg></button></div>
+<button class="envelope" aria-label="Распечатать письмо"><span class="card">Влада, привет!<br><small>Знаешь, как бывает? Видишь что-то смешное...</small></span><span class="fold"></span><span class="flap"></span><span class="seal">В</span><span class="to">для Влады</span></button>
+<footer><span>Как же здорово, что мы дружим!</span><a href="#top">Наверх ↑</a></footer>
+</section>
+</main>
+<button class="floating" hidden aria-label="Поставить песню на паузу"><span class="eq"></span><svg><use href="#pause"/></svg></button>
+<dialog><article><button class="close" aria-label="Закрыть">×</button><h3>Влада, привет!</h3>
+<p>Знаешь, как бывает? Видишь что-то смешное, и первая мысль — «надо Владе скинуть».</p>
+<p>Вот из таких мелочей и складывается то, за что я так ценю нашу дружбу. Спасибо, что с тобой можно быть собой.</p>
+<p>И да, ты очень красивая. Просто на случай, если сегодня тебе ещё об этом не говорили :)</p>
+</article></dialog>
+<dialog class="viewer" aria-label="Фотоальбом Влады"><button class="close" aria-label="Закрыть фотоальбом">×</button><div class="full"><div class="photo" role="img"></div></div><div class="controls"><button aria-label="Назад" class="prev round"><svg><use href="#arr"/></svg></button><span class="position" aria-live="polite"></span><button aria-label="Вперёд" class="next round"><svg><use href="#arr"/></svg></button></div></dialog>
+<script src="main.js"></script></body></html>
